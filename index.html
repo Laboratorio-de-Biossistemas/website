@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratório de Biossistemas | IF-USP</title>
+  <meta name="description" content="Laboratório de Biossistemas do Instituto de Física da USP — pesquisa em biofísica, biologia estrutural e nanotecnologia lipídica." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease}
+    .revealed{opacity:1;transform:translateY(0)}
+    .nav-links a.active{color:#fff;background:rgba(255,255,255,.15)}
+  </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#hero" class="nav-logo"><span class="logo-mark">B</span>iossistemas<span class="logo-usp"> | USP</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#pesquisa">Pesquisa</a></li>
+      <li><a href="#publicacoes">Publicações</a></li>
+      <li><a href="#artigos">Artigos em Destaque</a></li>
+      <li><a href="#noticias">Notícias</a></li>
+      <li><a href="#oportunidades">Oportunidades</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <img src="banner2.png" alt="Laboratório de Biossistemas" class="hero-banner" />
+  <div class="hero-content">
+    <p class="hero-subtitle">Instituto de Física — Universidade de São Paulo</p>
+    <h1 class="hero-title">Laboratório de<br><span>Biossistemas</span></h1>
+    <p class="hero-desc">Desvendando a física da vida — de proteínas a nanopartículas lipídicas,<br>conectando estrutura, função e impacto biotecnológico.</p>
+    <div class="hero-buttons">
+      <a href="#pesquisa" class="btn btn-primary">Nossa Pesquisa</a>
+      <a href="#oportunidades" class="btn btn-outline">Oportunidades</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><a href="#sobre"><i class="fa-solid fa-chevron-down"></i></a></div>
+</section>
+
+<section class="section section-light" id="sobre">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Quem somos</span>
+      <h2>Sobre o Laboratório</h2>
+      <p class="section-lead">O Laboratório de Biossistemas (IF-USP) investiga a organização estrutural e funcional de sistemas biológicos complexos por meio de técnicas biofísicas de ponta, integrando experimento, teoria e colaborações nacionais e internacionais.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-icon"><i class="fa-solid fa-atom"></i></div>
+        <h3>Biofísica Estrutural</h3>
+        <p>Caracterizamos proteínas, lipídios e suas interações em solução usando SAXS, DLS, SEC-MALS, fluorescência e dicroísmo circular — das moléculas isoladas aos complexos supramoleculares.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon"><i class="fa-solid fa-flask-vial"></i></div>
+        <h3>Nanotecnologia Lipídica</h3>
+        <p>Desenvolvemos e caracterizamos nanopartículas lipídicas — cubossomos, hexossomos e lipossomas — como plataformas para encapsulação de enzimas, fármacos e material genético.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon"><i class="fa-solid fa-dna"></i></div>
+        <h3>Biocatálise Sustentável</h3>
+        <p>Estudamos enzimas de interesse industrial em sistemas nanoestruturados, com foco em aplicações sustentáveis — de bio-olefinas a farmacêuticos — usando matérias-primas renováveis.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon"><i class="fa-solid fa-microscope"></i></div>
+        <h3>Infraestrutura de Ponta</h3>
+        <p>Acesso à linha Sapucaia (SAXS) do síncrotron Sirius (LNLS/CNPEM), a mais brilhante do hemisfério sul, além de instrumentação completa de espectroscopia e cromatografia no IF-USP.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="pesquisa">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Ciência que fazemos</span>
+      <h2>Linhas de Pesquisa</h2>
+      <p class="section-lead">Nossas pesquisas integram biofísica, bioquímica estrutural e nanotecnologia, com aplicações que vão da saúde à sustentabilidade.</p>
+    </div>
+    <div class="research-grid">
+      <div class="research-card">
+        <div class="research-number">01</div>
+        <h3>Cubossomos como Microrreatores Enzimáticos</h3>
+        <p>Encapsulação de P450 descarboxilases (CYP152) em nanopartículas cúbicas para produção sustentável de bio-olefinas a partir de óleos vegetais. Caracterizamos o complexo enzima–cubossomo por SAXS, Cryo-TEM e avaliamos atividade por GC-FID.</p>
+        <div class="research-tags"><span>Cubossomos</span><span>P450</span><span>SAXS</span><span>Bio-olefinas</span></div>
+      </div>
+      <div class="research-card">
+        <div class="research-number">02</div>
+        <h3>Interação Proteína–Lipídio</h3>
+        <p>Investigamos como proteínas interagem com membranas e bicamadas lipídicas em diferentes condições de pH, força iônica e temperatura, usando fluorescência, DLS e espalhamento de nêutrons.</p>
+        <div class="research-tags"><span>Membranas</span><span>Fluorescência</span><span>DLS</span></div>
+      </div>
+      <div class="research-card">
+        <div class="research-number">03</div>
+        <h3>Proteínas em Solução por SAXS</h3>
+        <p>Determinação de envelopes moleculares 3D, estados oligoméricos e conformações de proteínas em condições fisiológicas — sem cristalização — usando a linha Sapucaia do síncrotron Sirius.</p>
+        <div class="research-tags"><span>SAXS</span><span>SEC-MALS</span><span>Biologia Estrutural</span></div>
+      </div>
+      <div class="research-card">
+        <div class="research-number">04</div>
+        <h3>Nanopartículas para Drug Delivery</h3>
+        <p>Design e caracterização de sistemas lipídicos nanoestruturados para encapsulação e liberação controlada de fármacos e ácidos nucleicos, com foco em estabilidade coloidal e eficiência de encapsulação.</p>
+        <div class="research-tags"><span>Lipossomas</span><span>Nanopartículas</span><span>Drug Delivery</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="publicacoes">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Nossa produção</span>
+      <h2>Publicações Recentes</h2>
+      <p class="section-lead">Artigos publicados pelo grupo em periódicos internacionais revisados por pares.</p>
+    </div>
+    <div class="pub-list">
+      <article class="pub-item">
+        <div class="pub-year">2025</div>
+        <div class="pub-content">
+          <h4 class="pub-title">Coordinated Conformational Changes in P450 Decarboxylases Enable Hydrocarbons Production from Renewable Feedstocks</h4>
+          <p class="pub-authors">Generoso, W.C., Alvarenga, A.H.S., Simões, I.T., et al.</p>
+          <p class="pub-journal"><em>Nature Communications</em>, 16, 945</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1038/s41467-025-56256-4" target="_blank" class="pub-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+            <span class="pub-oa"><i class="fa-solid fa-lock-open"></i> Acesso Aberto</span>
+          </div>
+        </div>
+      </article>
+      <article class="pub-item">
+        <div class="pub-year">2025</div>
+        <div class="pub-content">
+          <h4 class="pub-title">Enhancing the Reactivity of a P450 Decarboxylase with Ionic Liquids</h4>
+          <p class="pub-authors">Nicholson, J.H., Chagas de Avila, M., Rodrigues de Melo, R., Zanphorlin, L.M., Brogan, A.P.S.</p>
+          <p class="pub-journal"><em>Green Chemistry</em>, 27, 517–526</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1039/D4GC05292G" target="_blank" class="pub-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+            <span class="pub-oa"><i class="fa-solid fa-lock-open"></i> Acesso Aberto</span>
+          </div>
+        </div>
+      </article>
+      <article class="pub-item">
+        <div class="pub-year">2023</div>
+        <div class="pub-content">
+          <h4 class="pub-title">Dimer-Assisted Mechanism of (Un)saturated Fatty Acid Decarboxylation for Alkene Production</h4>
+          <p class="pub-authors">Rade, L.L., Generoso, W.C., Das, S., ..., Makris, T.M., Zanphorlin, L.M.</p>
+          <p class="pub-journal"><em>PNAS</em>, 120(22), e2221483120</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1073/pnas.2221483120" target="_blank" class="pub-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+            <span class="pub-oa"><i class="fa-solid fa-lock-open"></i> Acesso Aberto</span>
+          </div>
+        </div>
+      </article>
+      <article class="pub-item">
+        <div class="pub-year">2023</div>
+        <div class="pub-content">
+          <h4 class="pub-title">A Short Review on the Applicability and Use of Cubosomes as Nanocarriers</h4>
+          <p class="pub-authors">Palma, A.S., Casadei, B.R., Lotierzo, M.C., de Castro, R.D., <strong>Barbosa, L.R.S.</strong></p>
+          <p class="pub-journal"><em>Biophysical Reviews</em>, 15(4), 553–567</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1007/s12551-023-01089-y" target="_blank" class="pub-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+            <span class="pub-oa"><i class="fa-solid fa-lock-open"></i> Acesso Aberto</span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="pub-footer">
+      <a href="https://scholar.google.com.br" target="_blank" class="btn btn-primary">Ver todas no Google Scholar <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-teal" id="artigos">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Journal Club</span>
+      <h2>Artigos em Destaque</h2>
+      <p class="section-lead">Resumos, discussões e perspectivas sobre publicações relevantes — escritos por membros do laboratório para qualquer pessoa curiosa.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="highlight-card">
+        <div class="highlight-badge">Biocatálise</div>
+        <h3>Como uma enzima transforma óleo vegetal em combustível?</h3>
+        <p>As P450 descarboxilases da família CYP152 convertem ácidos graxos de óleos vegetais em hidrocarbonetos usáveis como biocombustíveis. Exploramos o mecanismo catalítico e o que torna a OleTPRN especial frente às enzimas modelo.</p>
+        <div class="highlight-meta">
+          <span><i class="fa-regular fa-calendar"></i> Março 2026</span>
+          <span><i class="fa-regular fa-user"></i> Equipe Biossistemas</span>
+        </div>
+        <a href="#" class="highlight-link">Ler discussão <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-badge">Nanotecnologia</div>
+        <h3>Cubossomos</h3>
+        <p>Uma gotícula de óleo que se organiza internamente como uma rede tridimensional de canais — como um labirinto em miniatura. Os cubossomos podem carregar substâncias hidrofóbicas e proteínas ao mesmo tempo. Entenda a física por trás dessa arquitetura fascinante.</p>
+        <div class="highlight-meta">
+          <span><i class="fa-regular fa-calendar"></i> Fevereiro 2026</span>
+          <span><i class="fa-regular fa-user"></i> Equipe Biossistemas</span>
+        </div>
+        <a href="#" class="highlight-link">Ler discussão <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-badge">Técnicas</div>
+        <h3>O que o SAXS "vê" em uma proteína?</h3>
+        <p>O espalhamento de raios X a baixos ângulos determina o tamanho, a forma e o estado de agregação de proteínas em solução — sem a necessidade de cristais. O que um experimento no síncrotron Sirius nos revela sobre a estrutura de uma enzima?</p>
+        <div class="highlight-meta">
+          <span><i class="fa-regular fa-calendar"></i> Janeiro 2026</span>
+          <span><i class="fa-regular fa-user"></i> Equipe Biossistemas</span>
+        </div>
+        <a href="#" class="highlight-link">Ler discussão <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="noticias">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Acontecimentos</span>
+      <h2>Notícias do Laboratório</h2>
+    </div>
+    <div class="news-grid">
+      <article class="news-card featured">
+        <div class="news-tag">Novo Projeto</div>
+        <div class="news-date">Março 2026</div>
+        <h3>Projeto OleTPRN+Cubossomos — colaboração CNPEM–USP</h3>
+        <p>Novo projeto pós-doutoral investigará o encapsulamento da P450 descarboxilase OleTPRN em cubossomos para produção sustentável de bio-olefinas. Financiado pela FAPESP e CNPq em colaboração com a Dra. Letícia Zanphorlin (CNPEM/LNBR).</p>
+        <a href="#" class="news-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="news-card">
+        <div class="news-tag">Evento</div>
+        <div class="news-date">Junho 2026</div>
+        <h3>Ciência Aberta CNPEM — Escola Fernão Dias Paes</h3>
+        <p>Membros do laboratório participarão do programa Ciência Aberta no CNPEM, recebendo estudantes da Escola Pública no Estado de São Paulo com atividades práticas sobre biofísica e nanotecnologia.</p>
+        <a href="#" class="news-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="news-card">
+        <div class="news-tag">Publicação</div>
+        <div class="news-date">Janeiro 2025</div>
+        <h3>Artigo em Nature Communications — P450 descarboxilases</h3>
+        <p>Em colaboração com o grupo Zanphorlin (CNPEM), publicamos na Nature Communications o mecanismo conformacional que permite a P450 descarboxilases processarem substratos insaturados e óleo de destilaria de milho.</p>
+        <a href="https://doi.org/10.1038/s41467-025-56256-4" target="_blank" class="news-link">Ver artigo <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="news-card">
+        <div class="news-tag">Infraestrutura</div>
+        <div class="news-date">2024</div>
+        <h3>Acesso regular à linha Sapucaia do síncrotron Sirius</h3>
+        <p>O laboratório consolida acesso à linha de SAXS Sapucaia (LNLS/CNPEM), um dos instrumentos mais modernos do mundo para caracterização estrutural de sistemas biológicos em solução.</p>
+        <a href="#" class="news-link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="oportunidades">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Faça parte</span>
+      <h2>Oportunidades</h2>
+      <p class="section-lead">O laboratório recebe estudantes e pesquisadores com interesse em biofísica, biologia estrutural e nanotecnologia. Entre em contato!</p>
+    </div>
+    <div class="opp-grid">
+      <div class="opp-card">
+        <div class="opp-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="opp-tag">Iniciação Científica</div>
+        <h3>Alunos de Graduação</h3>
+        <p>Projetos de IC para alunos de Física, Biofísica, Farmácia e áreas afins. Trabalharemos com produção e purificação de proteínas, preparação de nanopartículas lipídicas e caracterização por DLS, SAXS, fluorescência e outros.</p>
+        <ul class="opp-requirements">
+          <li><i class="fa-solid fa-check"></i> A partir do 2.º ano de graduação</li>
+          <li><i class="fa-solid fa-check"></i> Disponibilidade de 10–20h/semana</li>
+          <li><i class="fa-solid fa-check"></i> Interesse em pesquisa experimental</li>
+        </ul>
+        <a href="#contato" class="btn btn-outline-light">Tenho interesse</a>
+      </div>
+      <div class="opp-card highlight">
+        <div class="opp-icon"><i class="fa-solid fa-flask"></i></div>
+        <div class="opp-tag">Abertas agora</div>
+        <h3>Doutorado</h3>
+        <p>Vaga para o Programa conjunto entre CNPEM e IFUSP. Projeto em biofísica de proteínas e nanopartículas lipídicas.</p>
+        <ul class="opp-requirements">
+          <li><i class="fa-solid fa-check"></i> Graduação em Física, Bioquímica, Química ou afins</li>
+          <li><i class="fa-solid fa-check"></i> Inglês para leitura científica</li>
+          <li><i class="fa-solid fa-check"></i> Bolsa disponível</li>
+        </ul>
+        <a href="#contato" class="btn btn-primary">Candidatar-se</a>
+      </div>
+      <div class="opp-card">
+        <div class="opp-icon"><i class="fa-solid fa-user-tie"></i></div>
+        <div class="opp-tag">Pós-Doutorado</div>
+        <h3>Pesquisadores</h3>
+        <p>Interessados em desenvolver projeto pós-doutoral nas nossas linhas de pesquisa podem entrar em contato. Auxiliamos na elaboração de projetos para FAPESP, CNPq e CAPES.</p>
+        <ul class="opp-requirements">
+          <li><i class="fa-solid fa-check"></i> Doutorado concluído ou próximo da defesa</li>
+          <li><i class="fa-solid fa-check"></i> Experiência em biofísica ou áreas correlatas</li>
+          <li><i class="fa-solid fa-check"></i> Perfil para publicações internacionais</li>
+        </ul>
+        <a href="#contato" class="btn btn-outline-light">Entrar em contato</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!--
+<section class="section section-light" id="equipe">
+  <div class="container">
+    <div class="section-header">
+      <h2>Nossa Equipe</h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar"><i class="fa-solid fa-user-circle"></i></div>
+        <h3>Prof. Dr. Leandro R. S. Barbosa</h3>
+        <p class="team-role">Coordenador do Laboratório</p>
+        <p class="team-bio">Professor do Instituto de Física da USP. Especialista em biofísica estrutural, espalhamento de raios X em solução e nanotecnologia lipídica.</p>
+        <div class="team-links">
+          <a href="#" title="Lattes"><i class="fa-solid fa-id-card"></i></a>
+          <a href="#" title="Google Scholar"><i class="fa-brands fa-google"></i></a>
+          <a href="#" title="ORCID"><i class="fa-brands fa-orcid"></i></a>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar"><i class="fa-solid fa-user-circle"></i></div>
+        <h3>Dra. Juliana Raw</h3>
+        <p class="team-role">Pós-Doutoranda</p>
+        <p class="team-bio">Biofísica. Especialista em SAXS, fluorescência e interação proteína-lipídio. Projeto: P450 descarboxilases em cubossomos para produção de bio-olefinas.</p>
+        <div class="team-links">
+          <a href="#" title="Lattes"><i class="fa-solid fa-id-card"></i></a>
+          <a href="#" title="ORCID"><i class="fa-brands fa-orcid"></i></a>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar add-member"><i class="fa-solid fa-user-plus"></i></div>
+        <h3>Você aqui?</h3>
+        <p class="team-role">Estudante / Pesquisador</p>
+        <p class="team-bio">Estamos sempre à procura de pessoas curiosas e motivadas. Conheça as oportunidades disponíveis no laboratório.</p>
+        <div class="team-links"><a href="#oportunidades"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+-->
+
+<section class="section section-teal" id="contato">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Fale conosco</span>
+      <h2>Contato</h2>
+      <p class="section-lead">Entre em contato para oportunidades, colaborações ou qualquer dúvida sobre nossa pesquisa.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <strong>Endereço</strong>
+            <p>Instituto de Física — USP<br>Rua do Matão, 1371<br>Cidade Universitária, São Paulo — SP, 05508-090</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <strong>E-mail</strong>
+            <p><a href="mailto:biossistemas@if.usp.br">biossistemas@if.usp.br</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-building-columns"></i>
+          <div>
+            <strong>Instituição</strong>
+            <p>Universidade de São Paulo<br>Instituto de Física (IF-USP)</p>
+          </div>
+        </div>
+        <!--
+        <div class="contact-social">
+          <a href="#" class="social-btn" title="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn" title="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+        </div>
+        -->
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Assunto</label>
+          <select id="subject" name="subject">
+            <option value="">Selecione...</option>
+            <option>Iniciação Científica</option>
+            <option>Pós-Graduação (Mestrado/Doutorado)</option>
+            <option>Pós-Doutorado</option>
+            <option>Colaboração científica</option>
+            <option>Imprensa / Divulgação</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fa-solid fa-paper-plane"></i> Enviar mensagem
+        </button>
+        <p class="form-note">O formulário abrirá seu cliente de e-mail padrão.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo"><span class="logo-mark">B</span>iossistemas | USP</p>
+        <p>Laboratório de Biossistemas<br>Instituto de Física — Universidade de São Paulo</p>
+        <p class="footer-funding">Apoio: <strong>FAPESP</strong> · <strong>CNPq</strong> · <strong>CAPES</strong></p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#pesquisa">Pesquisa</a></li>
+          <li><a href="#publicacoes">Publicações</a></li>
+          <li><a href="#artigos">Artigos em Destaque</a></li>
+          <li><a href="#noticias">Notícias</a></li>
+          <li><a href="#oportunidades">Oportunidades</a></li>
+          <li><a href="#equipe">Equipe</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Links Úteis</h4>
+        <ul>
+          <li><a href="https://www.if.usp.br" target="_blank">IF-USP</a></li>
+          <li><a href="https://www.usp.br" target="_blank">USP</a></li>
+          <li><a href="https://www.cnpem.br" target="_blank">CNPEM / Sirius</a></li>
+          <li><a href="https://www.fapesp.br" target="_blank">FAPESP</a></li>
+          <li><a href="https://www.cnpq.br" target="_blank">CNPq</a></li>
+          <li><a href="https://www.capes.gov.br" target="_blank">CAPES</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Laboratório de Biossistemas — IF-USP. Conteúdo sob <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>.</p>
+      <p>Hospedado no <a href="https://pages.github.com" target="_blank">GitHub Pages</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
